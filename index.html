@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JobMatch AI is an engineering concept for more relevant, explainable job discovery.">
+    <title>JobMatch AI — Find work that fits</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header" data-header>
+      <div class="nav-shell">
+        <a class="brand" href="#top" aria-label="JobMatch AI home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>JobMatch<em>AI</em></span>
+        </a>
+        <button class="theme-toggle" type="button" aria-pressed="false" data-theme-toggle>
+          <span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="sr-only" data-theme-label>Switch to light mode</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" data-menu-toggle>
+          <span class="sr-only">Open navigation</span><i></i><i></i>
+        </button>
+        <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation" data-menu>
+          <a href="#product">Product</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#features">Features</a>
+          <a href="#technology">Technology</a>
+          <button class="nav-cta" type="button" data-open-modal>Analyze resume <span aria-hidden="true">→</span></button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section-grid" id="top">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Intelligent job discovery</p>
+          <h1>Stop searching for jobs. <span>Start finding the right ones.</span></h1>
+          <p class="hero-lede">JobMatch AI turns your resume into a personalized job search — analyzing your skills, experience, and goals to surface opportunities worth your attention.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" type="button" data-open-modal>Analyze my resume <span aria-hidden="true">→</span></button>
+            <a class="button button-quiet" href="#product">Explore the product <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="product-note"><span class="pulse-dot" aria-hidden="true"></span> Built as an AI-powered job discovery platform.</p>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+          <div class="floating-card floating-card-one"><span class="mini-icon check">✓</span><div><b>Resume analyzed</b><small>Profile signals found</small></div></div>
+          <div class="floating-card floating-card-two"><span class="mini-icon sparkle">✦</span><div><b>12 relevant skills</b><small>Detected from resume</small></div></div>
+          <article class="hero-dashboard" data-dashboard>
+            <div class="dash-bar"><div class="dash-logo"><span class="brand-mark small" aria-hidden="true"><i></i><i></i><i></i></span> JobMatch<span>AI</span></div><span class="demo-tag">Sample data</span><button class="dash-user" type="button" aria-label="Sample user profile">SK</button></div>
+            <div class="dash-body">
+              <section class="candidate-panel">
+                <p class="panel-label">Candidate profile</p>
+                <div class="candidate-heading"><span class="avatar">SK</span><div><b>Sai Koti</b><small>Full-Stack / Data-focused Developer</small></div></div>
+                <div class="skill-block"><p>Skills detected <span>05</span></p><div class="skill-list"><span>Python</span><span>SQL</span><span>AWS</span><span>Machine Learning</span><span>JavaScript</span></div></div>
+                <div class="resume-match"><div><span>Resume match</span><b>87 <small>/ 100</small></b></div><div class="score-ring"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="16"/><circle class="score-progress" cx="21" cy="21" r="16"/></svg><span>87</span></div></div>
+              </section>
+              <section class="recommendation-panel">
+                <div class="panel-title"><div><p class="panel-label">Suggested for you</p><h2>Roles with momentum</h2></div><button class="filter-icon" type="button" aria-label="Filter sample roles">≡</button></div>
+                <div class="role-list">
+                  <article class="role-row active"><span class="role-symbol python">⌘</span><div class="role-info"><b>Senior Python Developer</b><small>Remote · Engineering</small></div><div class="role-score"><b>92%</b><span>match</span></div><span class="row-arrow">→</span></article>
+                  <article class="role-row"><span class="role-symbol data">∿</span><div class="role-info"><b>Data Analyst</b><small>Bengaluru · Analytics</small></div><div class="role-score"><b>88%</b><span>match</span></div><span class="row-arrow">→</span></article>
+                  <article class="role-row"><span class="role-symbol cloud">☁</span><div class="role-info"><b>Cloud Engineer</b><small>Hyderabad · Platform</small></div><div class="role-score"><b>84%</b><span>match</span></div><span class="row-arrow">→</span></article>
+                </div>
+                <p class="sample-caption">Recommendations shown are sample/demo data.</p>
+              </section>
+            </div>
+          </article>
+          <div class="floating-card floating-card-three"><span class="mini-icon graph">↗</span><div><b>Match score updated</b><small>+8 from skill relevance</small></div></div>
+        </div>
+      </section>
+
+      <section class="statement-band">
+        <div class="section-grid"><p>Less noise. <span>More signal.</span></p><p>Understand the fit before you spend time applying.</p></div>
+      </section>
+
+      <section class="product-section section-grid" id="product">
+        <div class="section-intro reveal"><p class="eyebrow"><span></span> Resume intelligence</p><h2>Your resume is more than a document.</h2><p>Turn experience, skills, and career goals into a search strategy.</p></div>
+        <div class="showcase-grid reveal">
+          <article class="profile-card">
+            <div class="card-topline"><p class="panel-label">Resume intelligence</p><span class="status-label"><i></i> Analyzed</span></div>
+            <div class="profile-identity"><span class="avatar large">SK</span><div><h3>Sai Koti</h3><p>Full Stack Development</p></div><button type="button" aria-label="More sample profile options">•••</button></div>
+            <div class="signal-chart" role="img" aria-label="Sample skills confidence chart"><div class="chart-y"><span>Strong</span><span>Growing</span></div><div class="chart-bars"><span class="bar-python"><i>Python</i></span><span class="bar-sql"><i>SQL</i></span><span class="bar-aws"><i>AWS</i></span><span class="bar-ml"><i>ML</i></span><span class="bar-js"><i>JS</i></span></div></div>
+            <div class="profile-skill-row"><span>Python</span><span>SQL</span><span>AWS</span><span>Machine Learning</span><span>JavaScript</span></div>
+          </article>
+          <article class="jobs-card">
+            <div class="card-topline"><div><p class="panel-label">Recommended jobs</p><h3>Closest matches <span class="demo-tag">Demo</span></h3></div><a href="#live-demo">View all <span>→</span></a></div>
+            <div class="compact-job-list">
+              <article><span class="job-logo logo-a">A</span><div><h4>Python Developer</h4><p>Sample source · Remote · Full time</p><div class="job-tags"><span>Python</span><span>FastAPI</span><span>SQL</span></div></div><div class="job-actions"><b>92%</b><small>match</small><button type="button">Apply <span>→</span></button></div></article>
+              <article><span class="job-logo logo-b">D</span><div><h4>Data Analyst</h4><p>Sample source · Bengaluru · Full time</p><div class="job-tags"><span>SQL</span><span>Python</span><span>BI</span></div></div><div class="job-actions"><b>88%</b><small>match</small><button type="button">Apply <span>→</span></button></div></article>
+            </div>
+            <p class="sample-caption">Job listings are presented as a product demo, not live vacancies.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="explain-section section-grid">
+        <div class="explain-copy reveal"><p class="eyebrow"><span></span> Explainable matching</p><h2>A score is useful when you can see the <em>why.</em></h2><p>JobMatch AI presents the signals behind a recommendation so you can make an informed next move.</p><p class="quiet-note">Illustrative matching explanation · Not a live calculation</p></div>
+        <article class="match-card reveal" data-match-card>
+          <div class="match-card-top"><div><p class="panel-label">Sample recommendation</p><h3>Python Developer</h3><p>Remote · Full time</p></div><div class="match-badge"><b>92%</b><span>Match</span></div></div>
+          <div class="match-summary"><span><i class="summary-line filled"></i> Skills overlap</span><strong>High</strong></div>
+          <button class="why-button" type="button" aria-expanded="false" aria-controls="match-details" data-match-toggle>Why 92%? <span aria-hidden="true">+</span></button>
+          <div class="match-details" id="match-details" aria-hidden="true">
+            <div><h4>Why this matches</h4><ul class="match-list positive"><li>Python</li><li>SQL</li><li>REST APIs</li><li>FastAPI</li></ul></div><div><h4>Worth building next</h4><ul class="match-list missing"><li>Docker</li></ul></div><p>This explanation shows example signals a matching engine could surface.</p></div>
+        </article>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="section-grid"><div class="section-intro center reveal"><p class="eyebrow"><span></span> A clearer path</p><h2>From resume to relevant roles.</h2><p>A focused workflow for exploring where your experience could fit.</p></div><ol class="steps-list">
+          <li class="reveal"><span>01</span><h3>Upload your resume</h3><p>Start with the experience and context you already have.</p></li>
+          <li class="reveal"><span>02</span><h3>AI understands your profile</h3><p>Skills, roles, and career signals are organized into a useful view.</p></li>
+          <li class="reveal"><span>03</span><h3>Jobs are matched to your skills</h3><p>Relevant capabilities are compared with each opportunity.</p></li>
+          <li class="reveal"><span>04</span><h3>Explore worth applying to</h3><p>Review the fit, understand the reasoning, and decide with clarity.</p></li>
+        </ol></div>
+      </section>
+
+      <section class="features-section section-grid" id="features">
+        <div class="section-intro reveal"><p class="eyebrow"><span></span> Designed for discernment</p><h2>Work with the signals that matter.</h2><p>Each product concept is about making job discovery feel more deliberate.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card reveal"><span class="feature-icon">⌁</span><h3>Resume Intelligence</h3><p>Understand skills, experience, and career signals in one profile.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon">◒</span><h3>Skill-Based Matching</h3><p>Compare candidate capabilities with job requirements.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon">◌</span><h3>Explainable Matches</h3><p>See why a recommendation fits your profile before pursuing it.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon">✦</span><h3>Personalized Discovery</h3><p>Prioritize opportunities around your preferences and direction.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon">▣</span><h3>Job Search Dashboard</h3><p>Keep relevant opportunities and next steps organized.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon">↗</span><h3>Export &amp; Workflow</h3><p>Designed to support future job-search workflows.</p></article>
+        </div>
+      </section>
+
+      <section class="live-demo-section" id="live-demo">
+        <div class="section-grid"><div class="demo-heading reveal"><div><p class="eyebrow"><span></span> Live job feed</p><h2>See the matching engine think.</h2><p>Choose a direction to explore current remote listings. Up to twelve results are ranked locally, and every Apply button opens the source listing.</p><label class="country-picker">Country<select data-filter="location" aria-label="Choose a country"><option>All countries</option><option>India</option><option>United States</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>Germany</option><option>France</option><option>Netherlands</option><option>Singapore</option><option>Japan</option><option>Brazil</option></select></label></div><span class="demo-live"><i></i> Live feed</span></div>
+        <div class="demo-console reveal">
+          <div class="demo-filters" role="group" aria-label="Live job filters">
+            <label>Role<select data-filter="role" aria-label="Role"><option>Python Developer</option><option>Data Analyst</option><option>Cloud Engineer</option></select></label>
+            <label>Experience<select data-filter="experience" aria-label="Experience"><option>Mid Level</option><option>Entry Level</option></select></label>
+          </div>
+          <div class="source-search-links" role="group" aria-label="Search selected role on external job platforms"><span>Also search this role on</span><a href="https://www.naukri.com/" target="_blank" rel="noopener" data-naukri-link>Naukri <b aria-hidden="true">↗</b><span class="sr-only"> in a new tab</span></a><a href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener" data-linkedin-link>LinkedIn Jobs <b aria-hidden="true">↗</b><span class="sr-only"> in a new tab</span></a></div>
+          <div class="demo-results" data-demo-results aria-live="polite" aria-busy="true"></div>
+          <p class="live-source-note">Listings are loaded from the <a href="https://remoteok.com/" target="_blank" rel="noopener">Remote OK public jobs feed ↗</a>. JobMatch AI ranks the returned listings locally using selected role and skill keywords; this is a relevance aid, not a verified hiring decision.</p>
+        </div></div>
+      </section>
+
+      <section class="technology-section section-grid" id="technology">
+        <div class="section-intro reveal"><p class="eyebrow"><span></span> Engineering approach</p><h2>Built for the way modern job discovery should work.</h2><p>A transparent product concept with an architecture designed around understandable steps.</p><div class="tech-chips"><span>Python</span><span>FastAPI</span><span>JavaScript</span><span>AI/ML</span><span>REST APIs</span><span>PostgreSQL</span><span>Git</span></div></div>
+        <div class="pipeline reveal"><div><span class="pipeline-num">01</span><b>Resume</b><small>Candidate document</small></div><i aria-hidden="true"></i><div><span class="pipeline-num">02</span><b>Parsing</b><small>Structured content</small></div><i aria-hidden="true"></i><div><span class="pipeline-num">03</span><b>Skill extraction</b><small>Relevant signals</small></div><i aria-hidden="true"></i><div><span class="pipeline-num">04</span><b>Candidate profile</b><small>Context and goals</small></div><i aria-hidden="true"></i><div class="pipeline-final"><span class="pipeline-num">05</span><b>Job matching</b><small>Recommendations</small></div></div>
+      </section>
+
+      <section class="honesty-section"><div class="section-grid reveal"><span class="honesty-mark">//</span><div><p class="eyebrow"><span></span> Transparent by design</p><h2>No inflated numbers. Just a better search experience.</h2></div><p>JobMatch AI is an engineering project focused on exploring how AI can make job discovery more relevant, explainable, and efficient.</p></div></section>
+
+      <section class="final-cta section-grid"><div class="final-cta-inner reveal"><p class="eyebrow"><span></span> Start with what you know</p><h2>Your next opportunity should match your skills.</h2><p>Turn your resume into a smarter starting point for your job search.</p><div class="hero-actions"><button class="button button-primary" type="button" data-open-modal>Analyze my resume <span aria-hidden="true">→</span></button><a class="button button-quiet" href="https://github.com/" target="_blank" rel="noopener">View GitHub <span aria-hidden="true">↗</span></a></div></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="section-grid"><div><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>JobMatch<em>AI</em></span></a><p>AI-powered job discovery concept.</p></div><nav aria-label="Footer navigation"><a href="#product">Product</a><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="https://github.com/saikotimedabalimi/job-matching/tree/main" target="_blank" rel="noopener">GitHub</a><a href="mailto:hello@example.com">Contact</a></nav><p class="footer-note">Built as an engineering project.</p></div></footer>
+
+    <div class="modal-backdrop" data-modal hidden><section class="analysis-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1"><button class="modal-close" type="button" aria-label="Close resume analysis" data-close-modal>×</button><div class="modal-start" data-modal-start><p class="eyebrow"><span></span> Product demonstration</p><h2 id="modal-title">Analyze your resume</h2><p>See how JobMatch AI could turn a resume into a useful starting point. No file is uploaded or processed.</p><label class="dropzone" data-dropzone><input id="resume-file" type="file" accept="application/pdf,.pdf" data-file-input><span class="upload-icon">↑</span><strong>Drop your PDF here</strong><span>or</span><em>Choose a file</em><small>Supported format: PDF · Demo only</small></label></div><div class="analysis-progress" data-analysis-progress hidden><p class="eyebrow"><span></span> Demo analysis</p><h2>Reading your resume</h2><ol><li class="is-active">Reading resume <span>01</span></li><li>Extracting skills <span>02</span></li><li>Understanding experience <span>03</span></li><li>Finding relevant opportunities <span>04</span></li><li>Complete <span>05</span></li></ol></div><div class="analysis-complete" data-analysis-complete hidden><span class="complete-icon">✓</span><p class="eyebrow"><span></span> Demo complete</p><h2>Your demo analysis is ready.</h2><p>We’ve illustrated the analysis experience — no data has been stored or sent anywhere.</p><button class="button button-primary" type="button" data-close-modal>Explore sample matches <span aria-hidden="true">→</span></button></div></section></div>
+    <div class="toast" role="status" aria-live="polite" data-toast><span>🚀</span><div><b>Developer mode unlocked</b><small>You found the secret. Nice debugging.</small></div></div>
+    <script src="js/navigation.js"></script><script src="js/demo.js"></script><script src="js/easter-egg.js"></script><script src="js/theme.js"></script><script src="js/main.js"></script>
+  </body>
+</html>
